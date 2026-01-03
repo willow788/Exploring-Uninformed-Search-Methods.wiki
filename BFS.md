@@ -6,7 +6,7 @@
 
 ![BFS](https://img.shields.io/badge/Algorithm-BFS-blue?style=for-the-badge)
 ![Complexity](https://img.shields.io/badge/Space-O(w)-orange?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-NEW-success? style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-NEW-success?style=for-the-badge)
 
 </div>
 
