@@ -4,7 +4,7 @@
 
 **Stack-based deep graph traversal**
 
-![DFS](https://img.shields.io/badge/Algorithm-DFS-green? style=for-the-badge)
+![DFS](https://img.shields.io/badge/Algorithm-DFS-green?style=for-the-badge)
 ![Complexity](https://img.shields.io/badge/Space-O(h)-orange?style=for-the-badge)
 
 </div>
