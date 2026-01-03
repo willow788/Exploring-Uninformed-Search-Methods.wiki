@@ -4,7 +4,7 @@
 
 **Common issues and their solutions**
 
-![Help](https://img.shields.io/badge/Need_Help%3F-We're_Here-blue? style=for-the-badge)
+![Help](https://img.shields.io/badge/Need_Help%3F-We're_Here-blue?style=for-the-badge)
 
 </div>
 
